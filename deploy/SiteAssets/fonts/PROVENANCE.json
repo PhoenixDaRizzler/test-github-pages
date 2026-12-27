@@ -1,0 +1,20 @@
+[
+  {
+    "font": "Bricolage Grotesque",
+    "stylesheet": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Hanken+Grotesk:wght@400..700&display=swap",
+    "file_source": "https://fonts.gstatic.com/l/font?kit=3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMnuECoAsyJBOm_OJWifiD30YfKfjZZoLvfzl-Molsg&skey=7f69194495102d00&v=v10",
+    "license_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/bricolagegrotesque/OFL.txt",
+    "sha256": "108cdb130aff069be81bf4df4e5578c00e6399f0c0bfbe73087d86079254eaa1",
+    "bytes": 82332,
+    "weight": "400 700"
+  },
+  {
+    "font": "Hanken Grotesk",
+    "stylesheet": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Hanken+Grotesk:wght@400..700&display=swap",
+    "file_source": "https://fonts.gstatic.com/l/font?kit=ieVd2YZDLWuGJpnzaiwFXS9tYvBRzyFLlZg_f_Ncs2Y46ti9FeTyLsmLx5RK8Joxhw&skey=5b527bd9249b78de&v=v12",
+    "license_source": "https://raw.githubusercontent.com/google/fonts/main/ofl/hankengrotesk/OFL.txt",
+    "sha256": "34eac30e40c837002a2b9c9d4d049723d31c06717182f726ada0575d42377ed3",
+    "bytes": 24468,
+    "weight": "400 700"
+  }
+]
